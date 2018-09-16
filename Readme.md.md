@@ -9,4 +9,4 @@
 
 Abstraction
 ---
-This repository maintains the information of the manual which is handle in readthedoc.    
+This repository maintains the information of the manual which is handle in readthedoc. The link to the book is [here](https://torchvision-sunner-book.readthedocs.io/en/latest/)    
